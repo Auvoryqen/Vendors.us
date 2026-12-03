@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Auvoryqen Network | Join as a Service Partner</title>
+<meta name="description" content="A referral network where service companies register and get introduced to clients. Partners are independent businesses.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌿%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#04120c;--bg2:#082417;--ink:#e9fff3;--mut:#9cc4af;--g:#2ee59d;--g2:#8dffc4;--gold:#f4c95d;--line:rgba(141,255,196,.18);--card:rgba(9,38,25,.62)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 "Trebuchet MS","Segoe UI",system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;letter-spacing:-.01em}
+a{color:var(--g2)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;backdrop-filter:blur(12px);background:rgba(4,18,12,.7);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{font:700 20px Georgia,serif;text-decoration:none;color:var(--ink)}
+.logo b{color:var(--g)}
+nav ul{display:flex;gap:20px;list-style:none;padding:0;overflow-x:auto}
+nav ul a{color:var(--mut);text-decoration:none;font-size:14px;white-space:nowrap}
+nav ul a:hover{color:var(--g2)}
+.btn{display:inline-block;border:0;border-radius:999px;padding:13px 26px;font:700 15px inherit;font-family:inherit;cursor:pointer;text-decoration:none;background:var(--g);color:#02150c;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(46,229,157,.4)}
+.btn.o{background:transparent;color:var(--g2);border:1.5px solid var(--g)}
+.hero{min-height:88vh;display:flex;align-items:center;padding:60px 0}
+.hero h1{font-size:clamp(40px,7vw,78px);max-width:11em}
+.hero p{max-width:34em;margin:22px 0 30px;color:var(--mut);font-size:18px}
+.hero .row{display:flex;gap:14px;flex-wrap:wrap}
+.note{margin-top:28px;max-width:38em;font-size:13.5px;color:var(--mut);border-left:3px solid var(--gold);padding-left:14px}
+section{padding:80px 0}
+section h2{font-size:clamp(28px,4vw,44px);margin-bottom:14px}
+.lead{color:var(--mut);max-width:40em;margin-bottom:34px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;backdrop-filter:blur(8px)}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{color:var(--mut);font-size:15px}
+.steps{counter-reset:s}
+.steps .card::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--g);color:#02150c;font-weight:700;margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tag{border:1px solid var(--line);border-radius:999px;padding:8px 16px;background:var(--card);font-size:14px}
+form{display:grid;gap:14px;grid-template-columns:1fr 1fr;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+form .f{grid-column:1/-1}
+label{display:grid;gap:6px;font-size:14px;color:var(--mut)}
+input,select,textarea{width:100%;background:rgba(2,15,9,.75);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit}
+input:focus,select:focus,textarea:focus,.btn:focus-visible,a:focus-visible{outline:2px solid var(--g);outline-offset:2px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:13.5px}
+.chk input{width:auto;margin-top:5px}
+#msg{min-height:1.4em;font-size:14px;color:var(--g2)}
+#plist .card{display:flex;flex-direction:column;gap:6px}
+#plist small{color:var(--gold)}
+.empty{border:1px dashed var(--line);border-radius:18px;padding:30px;color:var(--mut);text-align:center}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{color:var(--mut);margin-top:10px}
+footer{border-top:1px solid var(--line);padding:36px 0;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap}
+.split{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.bigq{font:italic 24px/1.4 Georgia,serif;color:var(--g2);max-width:30em}
+.glow{position:relative;overflow:hidden}
+.glow::after{content:"";position:absolute;inset:-1px;border-radius:inherit;background:linear-gradient(120deg,transparent 40%,rgba(141,255,196,.16),transparent 60%);transform:translateX(-100%);transition:transform .8s;pointer-events:none}
+.glow:hover::after{transform:translateX(100%)}
+@media(max-width:640px){form{grid-template-columns:1fr}nav ul{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<nav><div class="wrap"><a class="logo" href="#top">Auvoryqen <b>Network</b></a>
+<ul><li><a href="#how">How it works</a></li><li><a href="#services">Services</a></li><li><a href="#partners">Partners</a></li><li><a href="#clients">For clients</a></li><li><a href="#faq">FAQ</a></li></ul>
+<a class="btn" href="#join">Join as partner</a></div></nav>
+
+<main id="top">
+<div class="wrap hero"><div>
+<h1>Your services. Our client introductions.</h1>
+<p>Register your company, tell us what you do, and we will introduce you to clients who need it. You deal with the client directly. We only make the introduction.</p>
+<div class="row"><a class="btn" href="#join">Register your company</a><a class="btn o" href="#how">See how it works</a></div>
+<p class="note">Companies listed here are independent businesses. Listing does not mean a partnership, ownership, endorsement or guaranteed work with Auvoryqen.</p>
+</div></div>
+
+<section id="how"><div class="wrap">
+<h2>How the network works</h2>
+<p class="lead">Four steps from registration to your first introduction.</p>
+<div class="grid steps">
+<div class="card"><h3>Register</h3><p>Fill in the form below with your company, services and city.</p></div>
+<div class="card"><h3>We review</h3><p>We check your details and may contact you. Approved companies appear in the list below.</p></div>
+<div class="card"><h3>We introduce</h3><p>When a client needs your service, we pass on their requirement and your contact.</p></div>
+<div class="card"><h3>You work direct</h3><p>You agree scope, price and contract with the client yourself.</p></div>
+</div></div></section>
+
+<section id="why"><div class="wrap">
+<h2>Why join the network</h2>
+<p class="lead">You focus on delivery. We bring the introductions.</p>
+<div class="grid">
+<div class="card glow"><h3>New client requirements</h3><p>Receive enquiries that match your service and city, instead of searching for them.</p></div>
+<div class="card glow"><h3>Your own contract</h3><p>You set scope, price and terms directly with the client.</p></div>
+<div class="card glow"><h3>Public listing</h3><p>Approved companies appear in the partner list with their service and website.</p></div>
+<div class="card glow"><h3>No lock-in</h3><p>Stay independent and ask to be removed from the list whenever you want.</p></div>
+<div class="card glow"><h3>All company sizes</h3><p>From solo specialists to teams of hundreds, if the service is genuine.</p></div>
+<div class="card glow"><h3>Simple start</h3><p>One form, a short review, then you are on the list.</p></div>
+</div></div></section>
+
+<section id="services"><div class="wrap">
+<h2>Services we get requests for</h2>
+<p class="lead">Pick the closest category when you register. Other services are welcome too.</p>
+<div class="tags" id="cats"></div>
+</div></section>
+
+<section id="partners"><div class="wrap">
+<h2>Registered partners</h2>
+<p class="lead">This list updates by itself when a registration is approved. Listed companies are independent and are not owned by or officially partnered with Auvoryqen.</p>
+<div class="grid" id="plist"></div>
+</div></section>
+
+<section id="join"><div class="wrap">
+<h2>Register your company</h2>
+<p class="lead">Free to register. Please give accurate details, because clients rely on them.</p>
+<form id="f" novalidate>
+<label>Company name<input name="company" required maxlength="100"></label>
+<label>Contact person<input name="person" required maxlength="80"></label>
+<label>Email<input name="email" type="email" required></label>
+<label>Phone or WhatsApp<input name="phone" required maxlength="20"></label>
+<label>Main service<select name="category" id="catsel" required></select></label>
+<label>City and country<input name="city" required maxlength="80"></label>
+<label>Website (optional)<input name="website" type="url" placeholder="https://"></label>
+<label>Team size<select name="size"><option>1–10</option><option>11–50</option><option>51–200</option><option>200+</option></select></label>
+<label class="f">What can you deliver?<textarea name="about" rows="4" maxlength="600"></textarea></label>
+<label class="chk f"><input type="checkbox" name="consent" required><span>I confirm my details are correct and I agree to be contacted about client introductions. I understand listing is not a partnership with Auvoryqen.</span></label>
+<div class="f"><button class="btn" type="submit">Submit registration</button></div>
+<p class="f" id="msg" role="status"></p>
+</form></div></section>
+
+<section id="who"><div class="wrap">
+<h2>Who can join</h2>
+<div class="split">
+<div class="card"><h3>We look for</h3><p>Registered or established businesses and professionals with real work you can show, a working phone and email, and a clear service description.</p></div>
+<div class="card"><h3>We may decline</h3><p>Incomplete or inaccurate details, services we cannot match to clients, or anything illegal or misleading.</p></div>
+</div></div></section>
+
+<section id="clients"><div class="wrap">
+<h2>Need a service company?</h2>
+<p class="lead">Tell us what you need. We will pass your requirement to suitable independent companies. They contact you and agree terms with you directly.</p>
+<form id="cf" novalidate>
+<label>Your name<input name="person" required maxlength="80"></label>
+<label>Company (optional)<input name="company" maxlength="100"></label>
+<label>Email<input name="email" type="email" required></label>
+<label>Phone or WhatsApp<input name="phone" required maxlength="20"></label>
+<label>Service needed<select name="category" id="catsel2" required></select></label>
+<label>Budget range (optional)<input name="budget" maxlength="60"></label>
+<label class="f">Describe the requirement<textarea name="about" rows="4" required maxlength="800"></textarea></label>
+<label class="chk f"><input type="checkbox" name="consent" required><span>I agree to share this requirement with suitable companies and be contacted by them.</span></label>
+<div class="f"><button class="btn" type="submit">Send requirement</button></div>
+<p class="f" id="cmsg" role="status"></p>
+</form></div></section>
+
+<section id="faq"><div class="wrap">
+<h2>Questions</h2>
+<details><summary>Does Auvoryqen provide the services itself?</summary><p>No. We introduce clients to independent companies. The contract is between you and the client.</p></details>
+<details><summary>Is work guaranteed?</summary><p>No. We pass on requirements that match your services, but we cannot promise any volume of work.</p></details>
+<details><summary>Does it cost money to join?</summary><p>Registration is free. If we ever add a referral fee, we will agree it with you in writing before any introduction.</p></details>
+<details><summary>Why is my company not on the list yet?</summary><p>New registrations are reviewed first. Approved companies appear after the list refreshes.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap"><div>© <span id="yr"></span> Auvoryqen Technologies</div>
+<div><a id="fmail" href="#" target="_blank" rel="noopener"></a> · <a id="fwa" href="#" target="_blank" rel="noopener">WhatsApp</a></div></div></footer>
+
+<script>
+/* ===== EDIT THESE ===== */
+const CONFIG={
+  email:'auvoryqentechnologies@gmail.com',
+  whatsapp:'',        // digits only with country code, e.g. 919876543210
+  endpoint:''         // Google Apps Script web app URL (see README)
+};
+/* ====================== */
+const CATS=['Web & app development','ERP & software','IT support & networking','Digital marketing','Design & branding','Accounting & compliance','Legal & documentation','Staffing & recruitment','Training & education','Logistics & supply','Construction & interiors','Other'];
+const $=s=>document.querySelector(s);
+const esc=t=>String(t==null?'':t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+$('#yr').textContent=new Date().getFullYear();
+$('#cats').innerHTML=CATS.map(c=>'<span class="tag">'+esc(c)+'</span>').join('');
+$('#catsel').innerHTML='<option value="">Choose…</option>'+CATS.map(c=>'<option>'+esc(c)+'</option>').join('');
+const gm=(su,body)=>'https://mail.google.com/mail/?view=cm&to='+CONFIG.email+'&su='+encodeURIComponent(su)+'&body='+encodeURIComponent(body||'');
+$('#fmail').href=gm('Enquiry');$('#fmail').textContent=CONFIG.email;
+if(CONFIG.whatsapp)$('#fwa').href='https://wa.me/'+CONFIG.whatsapp;else $('#fwa').style.display='none';
+
+/* dynamic partner list: only approved companies come back from the endpoint */
+function renderPartners(list){
+  const el=$('#plist');
+  if(!list||!list.length){el.className='';el.innerHTML='<div class="empty">No companies are listed yet. Approved registrations will appear here automatically.</div>';return}
+  el.className='grid';
+  el.innerHTML=list.map(p=>{
+    let w='';try{const u=new URL(p.website);if(/^https?:$/.test(u.protocol))w='<a href="'+esc(u.href)+'" target="_blank" rel="noopener nofollow">Website</a>'}catch(e){}
+    return '<div class="card"><h3>'+esc(p.company)+'</h3><small>'+esc(p.category)+'</small><p>'+esc(p.city)+'</p>'+w+'</div>'}).join('');
+}
+async function loadPartners(){
+  if(!CONFIG.endpoint){renderPartners([]);return}
+  try{const r=await fetch(CONFIG.endpoint+'?action=list');renderPartners(await r.json())}catch(e){renderPartners([])}
+}
+loadPartners();
+
+/* forms (partner + client share one sender) */
+$('#catsel2').innerHTML=$('#catsel').innerHTML;
+function wire(form,msg,type,subj,okText){
+  form.addEventListener('submit',async e=>{
+    e.preventDefault();
+    if(!form.checkValidity()){form.reportValidity();return}
+    const d=Object.fromEntries(new FormData(form));d.type=type;
+    if(CONFIG.endpoint){
+      msg.textContent='Sending…';
+      try{await fetch(CONFIG.endpoint,{method:'POST',mode:'no-cors',body:new URLSearchParams(d)});msg.textContent=okText;form.reset()}
+      catch(err){msg.textContent='Could not send. Please email '+CONFIG.email+'.'}
+    }else{
+      window.open(gm(subj+(d.company||d.person),Object.entries(d).map(([k,v])=>k+': '+v).join('\n')),'_blank');
+      msg.textContent='Opening Gmail with your details. Press Send there to finish.';
+    }
+  });
+}
+wire($('#f'),$('#msg'),'partner','Partner registration: ','Thank you. Your registration is received and will be reviewed.');
+wire($('#cf'),$('#cmsg'),'client','Client requirement: ','Thank you. We will pass your requirement to suitable companies.');
+
+/* ===== Multi-layer 3D/4D background =====
+   1 aurora  2 3D warp starfield  3 perspective grid floor  4 rotating 3D node network
+   5 3D double helix  6 4D tesseract  7 4D 16-cell  8 pulse rings. Reacts to mouse and scroll. */
+(()=>{
+  const cv=$('#bg'),c=cv.getContext('2d');let W,H,D,cx,cy;
+  const rs=()=>{D=Math.min(devicePixelRatio||1,1.5);W=cv.width=innerWidth*D;H=cv.height=innerHeight*D;cx=W/2;cy=H/2};
+  rs();addEventListener('resize',rs);
+  const R=Math.random,TAU=Math.PI*2;
+  const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  let mx=0,my=0,sc=0,scv=0,last=0;
+  addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+  addEventListener('scroll',()=>{const n=scrollY/Math.max(1,document.body.scrollHeight-innerHeight);scv=Math.abs(n-last)*60;last=n;sc=n},{passive:true});
+  const rot=(v,i,j,a)=>{const x=v[i],y=v[j],s=Math.sin(a),k=Math.cos(a);v[i]=x*k-y*s;v[j]=x*s+y*k};
+  // 3D projection -> [sx,sy,depthScale]
+  const p3=(x,y,z,ox,oy,S)=>{const k=1.7/(2.7+z);return[ox+x*k*S,oy+y*k*S,k]};
+  const mk=(n)=>{const a=[];for(let i=0;i<n;i++)a.push([R()*2-1,R()*2-1,R()]);return a};
+  const stars=mk(260);
+  const nodes=[];for(let i=0;i<48;i++)nodes.push([R()*2.4-1.2,R()*2.4-1.2,R()*2.4-1.2]);
+  // 4D shapes
+  const tV=[];for(let i=0;i<16;i++)tV.push([i&1?1:-1,i&2?1:-1,i&4?1:-1,i&8?1:-1]);
+  const tE=[];for(let i=0;i<16;i++)for(let b=1;b<16;b<<=1)if(!(i&b))tE.push([i,i|b]);
+  const cV=[];for(let i=0;i<8;i++){const v=[0,0,0,0];v[i>>1]=i&1?1.5:-1.5;cV.push(v)}
+  const cE=[];for(let i=0;i<8;i++)for(let j=i+1;j<8;j++)if((i>>1)!==(j>>1))cE.push([i,j]);
+  const xf=(v,t,m,n)=>{const p=v.slice();rot(p,0,3,t*.45);rot(p,1,3,t*.31);rot(p,2,3,t*.23);rot(p,0,1,t*.17+m);rot(p,1,2,t*.13+n);rot(p,0,2,t*.11);return p};
+  const p4=p=>{const w=1/(2.6-p[3]);return p3(p[0]*w*1.6,p[1]*w*1.6,p[2]*w*1.6,0,0,1)};
+  function shape4(V,E,ox,oy,S,t,col,alt,m,n){
+    const T=V.map(v=>{const q=p4(xf(v,t,m,n));return[ox+q[0]*S,oy+q[1]*S,q[2]]});
+    c.lineWidth=1.5*D;
+    for(const [a,b] of E){const A=T[a],B=T[b],al=Math.min(.95,(A[2]+B[2])*.42);
+      c.strokeStyle=alt&&((a^b)===8)?'rgba(244,201,93,'+al+')':col+al+')';
+      c.beginPath();c.moveTo(A[0],A[1]);c.lineTo(B[0],B[1]);c.stroke()}
+    c.fillStyle='#d6ffe9';for(const q of T){c.beginPath();c.arc(q[0],q[1],2.6*D,0,TAU);c.fill()}
+  }
+  function frame(ms){
+    const t=still?3:ms/1000;scv*=.92;
+    const spd=.0035+scv*.01;
+    // 1 aurora
+    c.globalCompositeOperation='source-over';c.fillStyle='#04120c';c.fillRect(0,0,W,H);
+    const bl=[[.2,.25,'30,170,100',0],[.8,.35,'20,120,90',2],[.5,.8,'60,200,120',4]];
+    for(const [x,y,col,ph] of bl){const X=W*(x+Math.sin(t*.12+ph)*.12),Y=H*(y+Math.cos(t*.1+ph)*.12),r=Math.max(W,H)*.55;
+      const g=c.createRadialGradient(X,Y,0,X,Y,r);g.addColorStop(0,'rgba('+col+',.28)');g.addColorStop(1,'rgba('+col+',0)');c.fillStyle=g;c.fillRect(0,0,W,H)}
+    c.globalCompositeOperation='lighter';
+    // 2 warp starfield
+    const K=Math.min(W,H)*.55;c.lineCap='round';
+    for(const s of stars){const z0=s[2];s[2]-=spd;if(s[2]<=.02){s[0]=R()*2-1;s[1]=R()*2-1;s[2]=1;continue}
+      const z1=z0+spd*(2+scv*40);
+      const x0=cx+s[0]/z0*K*.35,y0=cy+s[1]/z0*K*.35,x1=cx+s[0]/s[2]*K*.35,y1=cy+s[1]/s[2]*K*.35;
+      c.strokeStyle='rgba(180,255,215,'+Math.min(.8,(1-s[2])*.9)+')';c.lineWidth=(1-s[2])*2.2*D;
+      c.beginPath();c.moveTo(cx+s[0]/z1*K*.35,cy+s[1]/z1*K*.35);c.lineTo(x1,y1);c.stroke()}
+    // 3 perspective grid floor
+    const hy=H*.68,off=(t*.35+sc*4)%1;c.lineWidth=1*D;
+    for(let i=0;i<16;i++){const p=(i+off)/16,y=hy+(H-hy)*p*p;c.strokeStyle='rgba(46,229,157,'+(p*.35)+')';c.beginPath();c.moveTo(0,y);c.lineTo(W,y);c.stroke()}
+    for(let k=-14;k<=14;k++){c.strokeStyle='rgba(46,229,157,.16)';c.beginPath();c.moveTo(cx+k*W*.012,hy);c.lineTo(cx+k*W*.14,H);c.stroke()}
+    // 4 rotating 3D node network
+    const ay=t*.13+mx*1.2+sc*3,ax=my*.6+Math.sin(t*.09)*.3,N=[];
+    for(const n of nodes){const v=n.slice();rot(v,0,2,ay);rot(v,1,2,ax);N.push(p3(v[0],v[1],v[2],cx,cy,Math.min(W,H)*.5).concat(v[2]))}
+    for(let i=0;i<N.length;i++)for(let j=i+1;j<N.length;j++){
+      const d=Math.hypot(N[i][0]-N[j][0],N[i][1]-N[j][1])/Math.min(W,H);
+      if(d<.2){c.strokeStyle='rgba(141,255,196,'+((.2-d)*1.6)+')';c.lineWidth=D;c.beginPath();c.moveTo(N[i][0],N[i][1]);c.lineTo(N[j][0],N[j][1]);c.stroke()}}
+    for(const q of N){c.fillStyle='rgba(141,255,196,'+Math.min(.9,q[2]*.55)+')';c.beginPath();c.arc(q[0],q[1],Math.max(1,q[2]*3.2)*D,0,TAU);c.fill()}
+    // 5 3D double helix (left)
+    const hx=W*(innerWidth>800?.1:.06),hs=Math.min(W,H)*.34,hp=[];
+    for(let s=0;s<2;s++){hp[s]=[];for(let i=0;i<46;i++){const a=i*.42+t*.9+s*Math.PI;
+      const v=[Math.cos(a)*.35,(i/45-.5)*2.7,Math.sin(a)*.35];rot(v,0,2,mx);hp[s].push(p3(v[0],v[1],v[2],hx+hs*.4,cy,hs))}}
+    for(let s=0;s<2;s++)for(const q of hp[s]){c.fillStyle=s?'rgba(244,201,93,'+Math.min(.9,q[2]*.5)+')':'rgba(46,229,157,'+Math.min(.9,q[2]*.5)+')';c.beginPath();c.arc(q[0],q[1],Math.max(1,q[2]*3)*D,0,TAU);c.fill()}
+    c.strokeStyle='rgba(141,255,196,.2)';c.lineWidth=D;
+    for(let i=0;i<46;i+=3){c.beginPath();c.moveTo(hp[0][i][0],hp[0][i][1]);c.lineTo(hp[1][i][0],hp[1][i][1]);c.stroke()}
+    // 6 and 7: 4D shapes
+    const big=Math.min(W,H)*.62;
+    shape4(tV,tE,W*(innerWidth>800?.72:.5),cy,big,t,'rgba(46,229,157,',true,mx,my);
+    shape4(cV,cE,W*(innerWidth>800?.3:.25),H*.3,big*.34,t*.8+2,'rgba(141,255,196,',false,-mx,-my);
+    // 8 pulse rings
+    for(let i=0;i<3;i++){const p=((t*.12+i/3)%1),r=p*Math.max(W,H)*.6;c.strokeStyle='rgba(46,229,157,'+(1-p)*.22+')';c.lineWidth=1.5*D;c.beginPath();c.ellipse(cx,hy,r,r*.25,0,0,TAU);c.stroke()}
+    if(!still)requestAnimationFrame(frame)}
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
